@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="media/login.webp" alt="login image" class="login-image" height="100px">
+        <h1>Welcome to Our Service</h1>
+    </header>
+    <div class="container">
+    <h2>Sign Up</h2>
+    <form >
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" placeholder="Enter unique User Name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter valid Email" required>
+        <button class="button2">Verify OTP</button>
+        <br><br>
+        
+        <label for="Mobile">Mobile:</label>
+        <input type="number" id="mobile" name="mobile" placeholder="Enter valid mobile Number" required>
+        <button class="button2">Verify OTP</button>
+        <br><br>
+        
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter Strong password" required><br><br>
+
+        <label for="con_password">Repassword:</label>
+        <input type="password" id="con_password" name="password" placeholder="Enter Strong repassword" required><br><br>
+
+        <lablel for="name">Name:</lablel>
+        <input type="text" id="name" name="name" placeholder="Enter your Full Name" required><br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" placeholder="Enter your Date Of Birth" required><br><br>
+
+        <lablel for="gender">Gender</lablel>
+        <input type="radio" name="male" value="Male">
+        <lablel >Male</lablel>
+        <input type="radio" name="male" value="female">
+        <lablel >Female</lablel>
+        <br><br>
+
+        <label for="categorys">Categorys:</label>
+        <select name="categorys" id="categorys">
+        <option name="categorys" value="other">Select Your Categorys</option>
+        <option name="categorys" value="teacher">Teacher</option>
+        <option name="categorys" value="teacher">Student</option>
+        <option name="categorys" value="employee">Employee</option>
+        <option name="categorys" value="employee">Other</option>
+        </select>
+        <br><br>
+        <button value="Submited" class="button1">Sign Up</button>
+        <br><br>
+        <p> If you are already register then <a href="#">login here</a>.</p>
+    </form>
+    </div>
+    <link rel="logicsheet" href="logic.js">
+</body>
+
+</html>
